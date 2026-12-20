@@ -10,7 +10,7 @@ Leica Instant for haotian is a community camera adaptation for Xiaomi 15 Pro.
 This repository publishes the project's original adaptation helpers under MIT;
 the complete camera APK depends on third-party components outside that grant.
 
-## R3.1.1 更新亮点
+## R3.1.1 更新
 
 - 修复徕卡一瞬 M9、M10R 开启白框水印后回退到备用影调的问题。
 - 修复虚化 Pro 把水印一起虚化、传奇一瞬重复添加水印的问题。
@@ -19,8 +19,7 @@ the complete camera APK depends on third-party components outside that grant.
 
 徕卡一瞬与传奇一瞬可分别选择 M3、M9 和 M10R。虚化 Pro 独立开关，首次使用默认关闭。应用保留基础 AI 拍摄功能，支持实况照片和录像，并适配了 Dolby Vision。
 
-**安装**　同签名的 R2.1、R3 用户可直接覆盖升级。正式版与独立测试版、系统相机可以共存，安装无需修改系统相机、system 或 vendor。完整更新说明与 APK 校验值见 [R3.1.1 更新日志](docs/R3.1.1.md)。
-
+**安装**　同签名的 R2.1、R3 用户可直接覆盖升级。正式版与独立测试版、系统相机可以共存，安装无需修改系统相机、system 或 vendor。
 ## 已公开的源码
 
 2026-10-24 根据正式 R1-d APK 与保留的适配开发材料整理：
