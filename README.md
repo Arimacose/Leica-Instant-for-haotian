@@ -4,6 +4,10 @@
 
 [下载 R3.1.1 APK](https://github.com/Arimacose/Leica-Instant-for-haotian/releases/download/R3.1.1/Leica-R3.1.1.apk) · [更新日志](docs/R3.1.1.md) · [GitHub Release](https://github.com/Arimacose/Leica-Instant-for-haotian/releases/tag/R3.1.1)
 
+**R3.2 独立测试版** 新增机型能力探测，加快传奇一瞬和 35 mm 虚化 Pro 处理，继续修复水印与照片保存问题。可与正式版共存。
+
+[下载 R3.2 测试版 APK](https://github.com/Arimacose/Leica-Instant-for-haotian/releases/download/R3.2-test/Leica-R3.2-test.apk) · [更新日志与实测数据](docs/R3.2-test.md) · [预发布页](https://github.com/Arimacose/Leica-Instant-for-haotian/releases/tag/R3.2-test)
+
 **本仓库现公开 R1-d 的部分原创适配层源码，采用 MIT 许可。完整 APK 包含第三方相机代码和资源，不属于整体 MIT 开源；本仓库也不能单独从源码构建完整相机 APK。** 许可边界见 [LICENSING.md](LICENSING.md)。
 
 Leica Instant for haotian is a community camera adaptation for Xiaomi 15 Pro.
